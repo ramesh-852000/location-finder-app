@@ -1,0 +1,30 @@
+<!--
+  Project: Location Finder App
+  Author: Ramesh R
+  Description: Search for a city or pin code and view it on an interactive map
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 Ramesh Location Finder App</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>🌍 Ramesh Location Finder App</h1>
+    <div id="search-box">
+        <input type="text" id="location-input" placeholder="Enter city or pin code">
+        <button onclick="findLocation()">Search</button>
+    </div>
+    <div id="details"></div>
+    <div id="map"></div>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
